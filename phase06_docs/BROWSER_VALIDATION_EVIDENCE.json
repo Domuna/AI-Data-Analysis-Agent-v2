@@ -1,0 +1,89 @@
+{
+  "fixture_source": "人工合成",
+  "actual_file_picker_upload_observed": true,
+  "fresh_server_process_observed": true,
+  "outbound_guard_triggered": false,
+  "real_model_api_requests": 0,
+  "isolated_copy_without_history": 1,
+  "runs": [
+    {
+      "run_id": "3fe7032694ab4790934f1665ceaeaf32",
+      "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+      "origin": "analysis",
+      "period": [
+        "2026-06-01",
+        "2026-06-08"
+      ],
+      "status": "completed",
+      "amount_source": "amount",
+      "independent": {
+        "total": 26000,
+        "channels": {
+          "web": 20000,
+          "store": 6000
+        },
+        "valid": 5,
+        "missing": 1
+      },
+      "aggregation_evidence": "ev_af7df9c51d3a17c5e634d77db5477dd32f89d5d664e460c52d2e35ba4ae6832c",
+      "chart_evidence": "ev_c683cde310322ce1c78d5dddb171fea655023435c1aeadf5f0865539b52bf0a1",
+      "model_requests_in_record": 3
+    },
+    {
+      "run_id": "e3d9f90b364842d4a313a15c0d2fba36",
+      "dataset_id": "af4ebad798e1f19dc5bc8e9c0dd6a327607f9479a5c048b4a3b68308caa96b31",
+      "origin": "replay",
+      "period": [
+        "2026-06-08",
+        "2026-06-15"
+      ],
+      "status": "completed",
+      "amount_source": "amount",
+      "independent": {
+        "total": 24000,
+        "channels": {
+          "web": 17000,
+          "store": 7000
+        },
+        "valid": 3,
+        "missing": 1
+      },
+      "aggregation_evidence": "ev_219801c3810dfb48abff5cf444ef5587ee95b72ad3fa9d910a69983582104618",
+      "chart_evidence": "ev_97d54470b4adea2fdef4b9ce22934b9bb907dfed3b191e3ea6e52c252a17a683",
+      "model_requests_in_record": 0
+    },
+    {
+      "run_id": "9fa13ce5f41e49acaadf597a23cf58a1",
+      "dataset_id": "f131a7666cf3d0cba3253495f49433c37228943639faea5cdf41558dce90ae29",
+      "origin": "replay",
+      "period": [
+        "2026-06-08",
+        "2026-06-15"
+      ],
+      "status": "completed",
+      "amount_source": "paid_cents",
+      "independent": {
+        "total": 24000,
+        "channels": {
+          "web": 17000,
+          "store": 7000
+        },
+        "valid": 3,
+        "missing": 1
+      },
+      "aggregation_evidence": "ev_1a3443018d114eb13deb679418a6a064975b1f901c3c76fa6fcdfaedcc490169",
+      "chart_evidence": "ev_7f1c23efdb0c3dd8a9edf8e2ca9bb478a0456f33b8f15bbc681d9f1a5d087dc1",
+      "model_requests_in_record": 0
+    }
+  ],
+  "absolute_cny_cents": -2000,
+  "relative": "-1/13",
+  "download": {
+    "file": "W2_BROWSER_REPORT.md",
+    "sha256": "9065b16a972baa51bd5236e9bd71a9b8ce37b041012e2f2b8789f5d5ba0e274e"
+  },
+  "frozen_source_zip_sha256": {
+    "phase05-official": "cb13a287fc278997e2313db8dccbbb5c7576852447ef5f1b2c95f47026c7841b",
+    "phase05b-official": "09e93b3de7d2fcdfada4b806c2ba13b7c3bc52def95c4e16e614b50e288280c6"
+  }
+}

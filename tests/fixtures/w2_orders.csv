@@ -1,0 +1,7 @@
+order_id,order_date,channel,region,status,amount,quantity
+q1,2026-06-08,web,North,paid,13000,2
+q2,2026-06-08,store,South,paid,7000,1
+q3,2026-06-09,web,South,refunded,6000,1
+q4,2026-06-10,web,East,paid,4000,1
+q5,2026-06-11,store,North,cancelled,9999,1
+q6,2026-06-12,web,North,paid,,1

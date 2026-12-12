@@ -1,0 +1,8 @@
+# Direct dependencies for the workspace and its acceptance benchmark.
+streamlit==1.68.0
+pandas==2.3.3
+plotly==6.3.1
+jsonschema==4.25.1
+psutil==7.1.3
+openai==2.38.0
+httpx==0.28.1

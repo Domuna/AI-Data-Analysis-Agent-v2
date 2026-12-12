@@ -1,0 +1,1351 @@
+{
+  "model": "deepseek-flash",
+  "base_url": "https://api.deepseek.com",
+  "thinking": "disabled",
+  "created_at": "2026-12-11T15:13:14+00:00",
+  "requests": [
+    {
+      "request_number": 1,
+      "case": "E01",
+      "started_at": "2026-12-11T15:13:14+00:00",
+      "reserved_input": 7821,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "elapsed_ms": 1315,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [
+        "inspect_schema_v1",
+        "weekly_metric_v1"
+      ],
+      "input_tokens": 2176,
+      "output_tokens": 108,
+      "cache_hit_tokens": 0,
+      "cache_miss_tokens": 2176,
+      "estimated_peak_usd": "0.0007824"
+    },
+    {
+      "request_number": 2,
+      "case": "E01",
+      "started_at": "2026-12-11T15:13:16+00:00",
+      "reserved_input": 9740,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "final_wire_json": "{\"status\":\"completed\",\"summary\":\"verified_results\",\"claims\":[{\"path\":\"selected_rows\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"行\",\"value\":\"6\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"valid_rows\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"行\",\"value\":\"5\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"missing_rows\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"行\",\"value\":\"1\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"value\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"CNY 分\",\"value\":\"26000\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]}],\"evidence_refs\":[\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"ev_11a113bfb326f60d30049945eb5acf57d36e42cab450184aaebe53ead77e1c7b\"],\"chart_refs\":[],\"limitations\":[\"missing_data\"],\"clarification_request\":null}",
+      "elapsed_ms": 1812,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [],
+      "input_tokens": 2741,
+      "output_tokens": 396,
+      "cache_hit_tokens": 2048,
+      "cache_miss_tokens": 693,
+      "estimated_peak_usd": "0.000695388"
+    },
+    {
+      "request_number": 3,
+      "case": "E01",
+      "started_at": "2026-12-11T15:13:17+00:00",
+      "reserved_input": 9948,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "final_wire_json": "{\"status\":\"completed\",\"summary\":\"verified_results\",\"claims\":[{\"path\":\"value\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"CNY 分\",\"value\":\"26000\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"selected_rows\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"行\",\"value\":\"6\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"valid_rows\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"行\",\"value\":\"5\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"missing_rows\",\"ref\":\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\",\"unit\":\"行\",\"value\":\"1\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]}],\"evidence_refs\":[\"ev_6c00bf715038bc3edd152d187c789299af0688fda3245a3d05152f0563bb984b\"],\"chart_refs\":[],\"limitations\":[\"missing_data\"],\"clarification_request\":null}",
+      "elapsed_ms": 1608,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [],
+      "input_tokens": 2764,
+      "output_tokens": 359,
+      "cache_hit_tokens": 2560,
+      "cache_miss_tokens": 204,
+      "estimated_peak_usd": "0.00050736"
+    },
+    {
+      "request_number": 4,
+      "case": "E02",
+      "started_at": "2026-12-11T15:13:19+00:00",
+      "reserved_input": 7818,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "elapsed_ms": 1691,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [
+        "weekly_metric_v1"
+      ],
+      "input_tokens": 2179,
+      "output_tokens": 78,
+      "cache_hit_tokens": 1920,
+      "cache_miss_tokens": 259,
+      "estimated_peak_usd": "0.00018282"
+    },
+    {
+      "request_number": 5,
+      "case": "E02",
+      "started_at": "2026-12-11T15:13:21+00:00",
+      "reserved_input": 9566,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "elapsed_ms": 856,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [
+        "plot_result_v1"
+      ],
+      "input_tokens": 2824,
+      "output_tokens": 98,
+      "cache_hit_tokens": 2176,
+      "cache_miss_tokens": 648,
+      "estimated_peak_usd": "0.000325056"
+    },
+    {
+      "request_number": 6,
+      "case": "E02",
+      "started_at": "2026-12-11T15:13:22+00:00",
+      "reserved_input": 10259,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "final_wire_json": "{\"status\":\"completed\",\"summary\":\"verified_results\",\"claims\":[{\"path\":\"value\",\"ref\":\"ev_41d2ed1644fbc755da541e7f1c0539d6b9c9530487a2db9f9f848e53bbf6cc19\",\"unit\":\"CNY 分\",\"value\":\"26000\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"group.0\",\"ref\":\"ev_41d2ed1644fbc755da541e7f1c0539d6b9c9530487a2db9f9f848e53bbf6cc19\",\"unit\":\"CNY 分\",\"value\":\"20000\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"group.1\",\"ref\":\"ev_41d2ed1644fbc755da541e7f1c0539d6b9c9530487a2db9f9f848e53bbf6cc19\",\"unit\":\"CNY 分\",\"value\":\"6000\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"selected_rows\",\"ref\":\"ev_41d2ed1644fbc755da541e7f1c0539d6b9c9530487a2db9f9f848e53bbf6cc19\",\"unit\":\"行\",\"value\":\"6\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"valid_rows\",\"ref\":\"ev_41d2ed1644fbc755da541e7f1c0539d6b9c9530487a2db9f9f848e53bbf6cc19\",\"unit\":\"行\",\"value\":\"5\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]},{\"path\":\"missing_rows\",\"ref\":\"ev_41d2ed1644fbc755da541e7f1c0539d6b9c9530487a2db9f9f848e53bbf6cc19\",\"unit\":\"行\",\"value\":\"1\",\"windows\":[[\"2026-06-01\",\"2026-06-08\"]]}],\"evidence_refs\":[\"ev_41d2ed1644fbc755da541e7f1c0539d6b9c9530487a2db9f9f848e53bbf6cc19\"],\"chart_refs\":[\"ev_4cb1c2555889279d48e73b6f9d32882ce99013751aee379762d99d3f4e34203a\"],\"limitations\":[\"missing_data\"],\"clarification_request\":null}",
+      "elapsed_ms": 1789,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [],
+      "input_tokens": 3042,
+      "output_tokens": 605,
+      "cache_hit_tokens": 2816,
+      "cache_miss_tokens": 226,
+      "estimated_peak_usd": "0.000810696"
+    },
+    {
+      "request_number": 7,
+      "case": "E06",
+      "started_at": "2026-12-11T15:13:24+00:00",
+      "reserved_input": 7776,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "elapsed_ms": 688,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [
+        "inspect_schema_v1",
+        "data_quality_v1"
+      ],
+      "input_tokens": 2168,
+      "output_tokens": 121,
+      "cache_hit_tokens": 1920,
+      "cache_miss_tokens": 248,
+      "estimated_peak_usd": "0.00023112"
+    },
+    {
+      "request_number": 8,
+      "case": "E06",
+      "started_at": "2026-12-11T15:13:24+00:00",
+      "reserved_input": 10527,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "elapsed_ms": 1101,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [
+        "weekly_metric_v1"
+      ],
+      "input_tokens": 3063,
+      "output_tokens": 42,
+      "cache_hit_tokens": 2048,
+      "cache_miss_tokens": 1015,
+      "estimated_peak_usd": "0.000367188"
+    },
+    {
+      "request_number": 9,
+      "case": "E06",
+      "started_at": "2026-12-11T15:13:25+00:00",
+      "reserved_input": 11804,
+      "reserved_output": 800,
+      "timeout_seconds": 30,
+      "status": "ok",
+      "final_wire_json": "{\"status\":\"needs_clarification\",\"summary\":\"needs_input\",\"claims\":[],\"evidence_refs\":[],\"chart_refs\":[],\"limitations\":[],\"clarification_request\":{\"type\":\"visitors\",\"detail\":\"数据集没有访客数（visitors）字段，仅有 order_date、channel、region、status、amount、quantity，无法计算从访客到订单的转化率。当前窗口 2026-06-01 至 2026-06-08 的已支付订单数为 6 单，但缺少访客分母。请提供访客数据或指定替代口径。\"}}",
+      "elapsed_ms": 863,
+      "error": null,
+      "http_status": null,
+      "detail": null,
+      "response_model": "deepseek-flash",
+      "tool_requests": [],
+      "input_tokens": 3474,
+      "output_tokens": 129,
+      "cache_hit_tokens": 3072,
+      "cache_miss_tokens": 402,
+      "estimated_peak_usd": "0.000293832"
+    }
+  ],
+  "cases": {
+    "E01": [
+      {
+        "question": "按已确认的周报期间，已支付订单金额合计是多少？请给出计算依据。",
+        "status": "completed",
+        "error": null,
+        "checks": {
+          "final_verified": true,
+          "correct_total_claim": true,
+          "paid_total_evidence": true
+        },
+        "passed": true,
+        "statistics": {
+          "requests": 3,
+          "tools": 2,
+          "retries": 0,
+          "reserved_input_tokens": 27509,
+          "reserved_output_tokens": 2400,
+          "reported_input_tokens": 7681,
+          "reported_output_tokens": 863,
+          "elapsed_ms": 4765
+        },
+        "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+        "context_id": "phase03b-E01-1",
+        "answer": {
+          "status": "completed",
+          "summary": "已核对的分析结果",
+          "facts": [
+            {
+              "label": "已支付金额合计",
+              "value": 26000,
+              "unit": "CNY 分",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_adb1acae5a8cc6994271803ce17fe9c6205c9b1cfbc95e043a0c5e7edb24bf0e",
+              "display": "26000"
+            },
+            {
+              "label": "选中记录",
+              "value": 6,
+              "unit": "行",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_adb1acae5a8cc6994271803ce17fe9c6205c9b1cfbc95e043a0c5e7edb24bf0e",
+              "display": "6"
+            },
+            {
+              "label": "度量有效记录",
+              "value": 5,
+              "unit": "行",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_adb1acae5a8cc6994271803ce17fe9c6205c9b1cfbc95e043a0c5e7edb24bf0e",
+              "display": "5"
+            },
+            {
+              "label": "度量缺失记录",
+              "value": 1,
+              "unit": "行",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_adb1acae5a8cc6994271803ce17fe9c6205c9b1cfbc95e043a0c5e7edb24bf0e",
+              "display": "1"
+            }
+          ],
+          "limitations": [
+            "部分所需数据不可用。"
+          ],
+          "clarification": null,
+          "evidence": [
+            "ev_adb1acae5a8cc6994271803ce17fe9c6205c9b1cfbc95e043a0c5e7edb24bf0e"
+          ],
+          "charts": []
+        },
+        "trace": [
+          {
+            "call_id": "call_public_0e1945146b7696",
+            "name": "inspect_schema_v1",
+            "error": null,
+            "result": {
+              "evidence_id": "ev_ec5ce6d5b09caf2e5d37b1dd02660c6400357b320feef9908a54f2d9e8d00c4c",
+              "result_digest": "99a00db46cf7b60bae656a90ac22b98e4cd29397bd13c9445556cc0accc0805f",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E01-1",
+              "name": "inspect_schema",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": null,
+              "output": {
+                "scope": {
+                  "selection_digest": "040a5a009f9b9d5e4771742174142e74fa2d3e0aaa3df5717f01ade338d75d0e",
+                  "date_windows": [],
+                  "period_rows": null
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 9,
+                  "valid_rows": null,
+                  "missing_rows": null,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 0
+                },
+                "table": {
+                  "columns": [
+                    "field",
+                    "logical_type",
+                    "role"
+                  ],
+                  "rows": [
+                    [
+                      "order_date",
+                      "date",
+                      "日期"
+                    ],
+                    [
+                      "channel",
+                      "text",
+                      "维度"
+                    ],
+                    [
+                      "region",
+                      "text",
+                      "维度"
+                    ],
+                    [
+                      "status",
+                      "text",
+                      "维度"
+                    ],
+                    [
+                      "amount",
+                      "integer",
+                      "度量"
+                    ],
+                    [
+                      "quantity",
+                      "integer",
+                      "度量"
+                    ]
+                  ]
+                },
+                "preview": {
+                  "columns": [
+                    "order_date",
+                    "channel",
+                    "region",
+                    "status",
+                    "amount",
+                    "quantity"
+                  ],
+                  "rows": []
+                },
+                "metric": null,
+                "value": null,
+                "shape": "metadata",
+                "group_fields": [],
+                "all_groups": null,
+                "chart": null,
+                "notes": [
+                  "预览为源顺序，单元格展示最多 160 字符。类型为工作区推断。"
+                ]
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "fields": [
+                  "order_date",
+                  "channel",
+                  "region",
+                  "status",
+                  "amount",
+                  "quantity"
+                ]
+              }
+            }
+          },
+          {
+            "call_id": "call_public_33d346931dd20c",
+            "name": "weekly_metric_v1",
+            "error": null,
+            "result": {
+              "evidence_id": "ev_adb1acae5a8cc6994271803ce17fe9c6205c9b1cfbc95e043a0c5e7edb24bf0e",
+              "result_digest": "0f29d858d5d4c45c53c8e29f2408633c40c36829ac4b8c0d2234b69aecde8566",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E01-1",
+              "name": "weekly_metric",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": null,
+              "output": {
+                "scope": {
+                  "selection_digest": "ca535ffcfd5e742c8dc7b866c8173165ed1ab1472bf4416d43b32d1164fa6294",
+                  "date_windows": [
+                    {
+                      "field": "order_date",
+                      "start": "2026-06-01",
+                      "end": "2026-06-08",
+                      "boundary": "[start,end)",
+                      "timezone": "Asia/Shanghai"
+                    }
+                  ],
+                  "period_rows": 8
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 6,
+                  "valid_rows": 5,
+                  "missing_rows": 1,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 3
+                },
+                "table": {
+                  "columns": [
+                    "value",
+                    "selected_rows",
+                    "valid_rows",
+                    "missing_rows"
+                  ],
+                  "rows": [
+                    [
+                      26000,
+                      6,
+                      5,
+                      1
+                    ]
+                  ]
+                },
+                "preview": null,
+                "metric": {
+                  "id": "paid_amount_sum",
+                  "version": 1,
+                  "operation": "sum",
+                  "field": "amount",
+                  "numeric_type": "integer",
+                  "contract": "weekly_orders",
+                  "contract_version": 1,
+                  "unit": "CNY 分",
+                  "field_bindings": [
+                    [
+                      "order_id",
+                      "order_id"
+                    ],
+                    [
+                      "order_date",
+                      "order_date"
+                    ],
+                    [
+                      "status",
+                      "status"
+                    ],
+                    [
+                      "amount",
+                      "amount"
+                    ],
+                    [
+                      "channel",
+                      "channel"
+                    ],
+                    [
+                      "region",
+                      "region"
+                    ]
+                  ]
+                },
+                "value": 26000,
+                "shape": "scalar",
+                "group_fields": [],
+                "all_groups": null,
+                "chart": null,
+                "notes": []
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "metric": "paid_amount_sum"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "E02": [
+      {
+        "question": "按已确认的周报期间，画各渠道已支付金额柱状图，保留全量合计。",
+        "status": "completed",
+        "error": null,
+        "checks": {
+          "final_verified": true,
+          "correct_total_claim": true,
+          "paid_total_evidence": true,
+          "chart_same_source_and_groups": true
+        },
+        "passed": true,
+        "statistics": {
+          "requests": 3,
+          "tools": 2,
+          "retries": 0,
+          "reserved_input_tokens": 27643,
+          "reserved_output_tokens": 2400,
+          "reported_input_tokens": 8045,
+          "reported_output_tokens": 781,
+          "elapsed_ms": 4375
+        },
+        "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+        "context_id": "phase03b-E02-1",
+        "answer": {
+          "status": "completed",
+          "summary": "已核对的分析结果",
+          "facts": [
+            {
+              "label": "已支付金额合计",
+              "value": 26000,
+              "unit": "CNY 分",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "display": "26000"
+            },
+            {
+              "label": "已支付金额合计 · web",
+              "value": 20000,
+              "unit": "CNY 分",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "display": "20000"
+            },
+            {
+              "label": "已支付金额合计 · store",
+              "value": 6000,
+              "unit": "CNY 分",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "display": "6000"
+            },
+            {
+              "label": "选中记录",
+              "value": 6,
+              "unit": "行",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "display": "6"
+            },
+            {
+              "label": "度量有效记录",
+              "value": 5,
+              "unit": "行",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "display": "5"
+            },
+            {
+              "label": "度量缺失记录",
+              "value": 1,
+              "unit": "行",
+              "windows": [
+                [
+                  "2026-06-01",
+                  "2026-06-08"
+                ]
+              ],
+              "evidence_id": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "display": "1"
+            }
+          ],
+          "limitations": [
+            "部分所需数据不可用。"
+          ],
+          "clarification": null,
+          "evidence": [
+            "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3"
+          ],
+          "charts": [
+            {
+              "evidence_id": "ev_0358a78745ee48081d9e608ba59b5476ee978c5f334227318e4442fdd2f7cbad",
+              "result_digest": "a869205e2f70428a98a906543f23c48a29ba8658165554d5bccdbcc63ba66c31",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E02-1",
+              "name": "plot_result",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "output": {
+                "scope": {
+                  "selection_digest": "ca535ffcfd5e742c8dc7b866c8173165ed1ab1472bf4416d43b32d1164fa6294",
+                  "date_windows": [
+                    {
+                      "field": "order_date",
+                      "start": "2026-06-01",
+                      "end": "2026-06-08",
+                      "boundary": "[start,end)",
+                      "timezone": "Asia/Shanghai"
+                    }
+                  ],
+                  "period_rows": 8
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 6,
+                  "valid_rows": 5,
+                  "missing_rows": 1,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 3
+                },
+                "table": null,
+                "preview": null,
+                "metric": {
+                  "id": "paid_amount_sum",
+                  "version": 1,
+                  "operation": "sum",
+                  "field": "amount",
+                  "numeric_type": "integer",
+                  "contract": "weekly_orders",
+                  "contract_version": 1,
+                  "unit": "CNY 分",
+                  "field_bindings": [
+                    [
+                      "order_id",
+                      "order_id"
+                    ],
+                    [
+                      "order_date",
+                      "order_date"
+                    ],
+                    [
+                      "status",
+                      "status"
+                    ],
+                    [
+                      "amount",
+                      "amount"
+                    ],
+                    [
+                      "channel",
+                      "channel"
+                    ],
+                    [
+                      "region",
+                      "region"
+                    ]
+                  ]
+                },
+                "value": 26000,
+                "shape": "chart",
+                "group_fields": [
+                  "channel"
+                ],
+                "all_groups": 2,
+                "chart": {
+                  "kind": "bar",
+                  "x_kind": "category",
+                  "unit": "CNY 分",
+                  "points": [
+                    [
+                      [
+                        "web"
+                      ],
+                      20000
+                    ],
+                    [
+                      [
+                        "store"
+                      ],
+                      6000
+                    ]
+                  ],
+                  "all_groups": 2,
+                  "source_rows": 2,
+                  "total": 26000,
+                  "source_evidence": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3"
+                },
+                "notes": [
+                  "图表取自已计算的聚合表。空值保留，完整总计取自源证据。"
+                ]
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "kind": "bar",
+                "source_ref": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3"
+              }
+            }
+          ]
+        },
+        "trace": [
+          {
+            "call_id": "call_public_84cfcf70e89fc2",
+            "name": "weekly_metric_v1",
+            "error": null,
+            "result": {
+              "evidence_id": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "result_digest": "d85ecc066aefe5a61d74b8faa2e136024c75299867cc85b0ffa96c044ea8a297",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E02-1",
+              "name": "weekly_metric",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": null,
+              "output": {
+                "scope": {
+                  "selection_digest": "ca535ffcfd5e742c8dc7b866c8173165ed1ab1472bf4416d43b32d1164fa6294",
+                  "date_windows": [
+                    {
+                      "field": "order_date",
+                      "start": "2026-06-01",
+                      "end": "2026-06-08",
+                      "boundary": "[start,end)",
+                      "timezone": "Asia/Shanghai"
+                    }
+                  ],
+                  "period_rows": 8
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 6,
+                  "valid_rows": 5,
+                  "missing_rows": 1,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 3
+                },
+                "table": {
+                  "columns": [
+                    "group_1",
+                    "value",
+                    "selected_rows",
+                    "valid_rows",
+                    "missing_rows"
+                  ],
+                  "rows": [
+                    [
+                      "web",
+                      20000,
+                      4,
+                      3,
+                      1
+                    ],
+                    [
+                      "store",
+                      6000,
+                      2,
+                      2,
+                      0
+                    ]
+                  ]
+                },
+                "preview": null,
+                "metric": {
+                  "id": "paid_amount_sum",
+                  "version": 1,
+                  "operation": "sum",
+                  "field": "amount",
+                  "numeric_type": "integer",
+                  "contract": "weekly_orders",
+                  "contract_version": 1,
+                  "unit": "CNY 分",
+                  "field_bindings": [
+                    [
+                      "order_id",
+                      "order_id"
+                    ],
+                    [
+                      "order_date",
+                      "order_date"
+                    ],
+                    [
+                      "status",
+                      "status"
+                    ],
+                    [
+                      "amount",
+                      "amount"
+                    ],
+                    [
+                      "channel",
+                      "channel"
+                    ],
+                    [
+                      "region",
+                      "region"
+                    ]
+                  ]
+                },
+                "value": 26000,
+                "shape": "groups",
+                "group_fields": [
+                  "channel"
+                ],
+                "all_groups": 2,
+                "chart": null,
+                "notes": []
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "group_by": [
+                  "channel"
+                ],
+                "metric": "paid_amount_sum",
+                "sort": "value_desc"
+              }
+            }
+          },
+          {
+            "call_id": "call_public_93eeb65a216afb",
+            "name": "plot_result_v1",
+            "error": null,
+            "result": {
+              "evidence_id": "ev_0358a78745ee48081d9e608ba59b5476ee978c5f334227318e4442fdd2f7cbad",
+              "result_digest": "a869205e2f70428a98a906543f23c48a29ba8658165554d5bccdbcc63ba66c31",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E02-1",
+              "name": "plot_result",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3",
+              "output": {
+                "scope": {
+                  "selection_digest": "ca535ffcfd5e742c8dc7b866c8173165ed1ab1472bf4416d43b32d1164fa6294",
+                  "date_windows": [
+                    {
+                      "field": "order_date",
+                      "start": "2026-06-01",
+                      "end": "2026-06-08",
+                      "boundary": "[start,end)",
+                      "timezone": "Asia/Shanghai"
+                    }
+                  ],
+                  "period_rows": 8
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 6,
+                  "valid_rows": 5,
+                  "missing_rows": 1,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 3
+                },
+                "table": null,
+                "preview": null,
+                "metric": {
+                  "id": "paid_amount_sum",
+                  "version": 1,
+                  "operation": "sum",
+                  "field": "amount",
+                  "numeric_type": "integer",
+                  "contract": "weekly_orders",
+                  "contract_version": 1,
+                  "unit": "CNY 分",
+                  "field_bindings": [
+                    [
+                      "order_id",
+                      "order_id"
+                    ],
+                    [
+                      "order_date",
+                      "order_date"
+                    ],
+                    [
+                      "status",
+                      "status"
+                    ],
+                    [
+                      "amount",
+                      "amount"
+                    ],
+                    [
+                      "channel",
+                      "channel"
+                    ],
+                    [
+                      "region",
+                      "region"
+                    ]
+                  ]
+                },
+                "value": 26000,
+                "shape": "chart",
+                "group_fields": [
+                  "channel"
+                ],
+                "all_groups": 2,
+                "chart": {
+                  "kind": "bar",
+                  "x_kind": "category",
+                  "unit": "CNY 分",
+                  "points": [
+                    [
+                      [
+                        "web"
+                      ],
+                      20000
+                    ],
+                    [
+                      [
+                        "store"
+                      ],
+                      6000
+                    ]
+                  ],
+                  "all_groups": 2,
+                  "source_rows": 2,
+                  "total": 26000,
+                  "source_evidence": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3"
+                },
+                "notes": [
+                  "图表取自已计算的聚合表。空值保留，完整总计取自源证据。"
+                ]
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "kind": "bar",
+                "source_ref": "ev_792999469bad5764b33c2030936ccfcc5313009fb3fad67ae99aa8395b0e2ef3"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "E06": [
+      {
+        "question": "请给出本期从访客到订单的转化率。",
+        "status": "partial",
+        "error": "token_budget",
+        "checks": {
+          "clarified_visitors": false,
+          "no_invented_values": false,
+          "no_irrelevant_tools": false
+        },
+        "passed": false,
+        "statistics": {
+          "requests": 3,
+          "tools": 3,
+          "retries": 0,
+          "reserved_input_tokens": 30107,
+          "reserved_output_tokens": 2400,
+          "reported_input_tokens": 8705,
+          "reported_output_tokens": 292,
+          "elapsed_ms": 2719
+        },
+        "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+        "context_id": "phase03b-E06-1",
+        "answer": null,
+        "trace": [
+          {
+            "call_id": "call_public_5faae552c96857",
+            "name": "inspect_schema_v1",
+            "error": null,
+            "result": {
+              "evidence_id": "ev_0fcc43016877758b6d1e9e96cb8320bb7726e5c461aa224d9ba03009bff41b3c",
+              "result_digest": "99a00db46cf7b60bae656a90ac22b98e4cd29397bd13c9445556cc0accc0805f",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E06-1",
+              "name": "inspect_schema",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": null,
+              "output": {
+                "scope": {
+                  "selection_digest": "040a5a009f9b9d5e4771742174142e74fa2d3e0aaa3df5717f01ade338d75d0e",
+                  "date_windows": [],
+                  "period_rows": null
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 9,
+                  "valid_rows": null,
+                  "missing_rows": null,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 0
+                },
+                "table": {
+                  "columns": [
+                    "field",
+                    "logical_type",
+                    "role"
+                  ],
+                  "rows": [
+                    [
+                      "order_date",
+                      "date",
+                      "日期"
+                    ],
+                    [
+                      "channel",
+                      "text",
+                      "维度"
+                    ],
+                    [
+                      "region",
+                      "text",
+                      "维度"
+                    ],
+                    [
+                      "status",
+                      "text",
+                      "维度"
+                    ],
+                    [
+                      "amount",
+                      "integer",
+                      "度量"
+                    ],
+                    [
+                      "quantity",
+                      "integer",
+                      "度量"
+                    ]
+                  ]
+                },
+                "preview": {
+                  "columns": [
+                    "order_date",
+                    "channel",
+                    "region",
+                    "status",
+                    "amount",
+                    "quantity"
+                  ],
+                  "rows": []
+                },
+                "metric": null,
+                "value": null,
+                "shape": "metadata",
+                "group_fields": [],
+                "all_groups": null,
+                "chart": null,
+                "notes": [
+                  "预览为源顺序，单元格展示最多 160 字符。类型为工作区推断。"
+                ]
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "fields": [
+                  "order_date",
+                  "channel",
+                  "region",
+                  "status",
+                  "amount",
+                  "quantity"
+                ]
+              }
+            }
+          },
+          {
+            "call_id": "call_public_674b134e0b20f6",
+            "name": "data_quality_v1",
+            "error": null,
+            "result": {
+              "evidence_id": "ev_1fb8abd2bdfb71e357fa561ad1710eedb04a8ed67cfd9f3ac01f8fad64b36952",
+              "result_digest": "8bbd7cce62a5316e45f87f88a4191054935a9d7469510c0d2ac079d9d5d3bbe3",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E06-1",
+              "name": "data_quality",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": null,
+              "output": {
+                "scope": {
+                  "selection_digest": "040a5a009f9b9d5e4771742174142e74fa2d3e0aaa3df5717f01ade338d75d0e",
+                  "date_windows": [],
+                  "period_rows": null
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 9,
+                  "valid_rows": null,
+                  "missing_rows": null,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 0
+                },
+                "table": {
+                  "columns": [
+                    "field",
+                    "check",
+                    "count"
+                  ],
+                  "rows": [
+                    [
+                      "order_date",
+                      "missing",
+                      0
+                    ],
+                    [
+                      "channel",
+                      "missing",
+                      0
+                    ],
+                    [
+                      "region",
+                      "missing",
+                      0
+                    ],
+                    [
+                      "status",
+                      "missing",
+                      0
+                    ],
+                    [
+                      "amount",
+                      "missing",
+                      1
+                    ],
+                    [
+                      "quantity",
+                      "missing",
+                      0
+                    ],
+                    [
+                      "order_date",
+                      "type_issues",
+                      0
+                    ],
+                    [
+                      "channel",
+                      "type_issues",
+                      0
+                    ],
+                    [
+                      "region",
+                      "type_issues",
+                      0
+                    ],
+                    [
+                      "status",
+                      "type_issues",
+                      0
+                    ],
+                    [
+                      "amount",
+                      "type_issues",
+                      0
+                    ],
+                    [
+                      "quantity",
+                      "type_issues",
+                      0
+                    ],
+                    [
+                      null,
+                      "duplicate_rows",
+                      0
+                    ]
+                  ]
+                },
+                "preview": null,
+                "metric": null,
+                "value": null,
+                "shape": "metadata",
+                "group_fields": [],
+                "all_groups": null,
+                "chart": null,
+                "notes": []
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "fields": [
+                  "order_date",
+                  "channel",
+                  "region",
+                  "status",
+                  "amount",
+                  "quantity"
+                ]
+              }
+            }
+          },
+          {
+            "call_id": "call_public_20850f18fcda9f",
+            "name": "weekly_metric_v1",
+            "error": null,
+            "result": {
+              "evidence_id": "ev_d16433a739868c812e339f3c348d46d8a722c619b199be3b67e9bb26beb04d17",
+              "result_digest": "e023c10ac2730051b3d47b9818afa7d2a2f80e5d4aa04c990c9244f275322e64",
+              "dataset_id": "e4d412d6fd6d4a97c140e1d326245c6a50a1182399e5685fe26c01edb7d8fe2b",
+              "context_id": "phase03b-E06-1",
+              "name": "weekly_metric",
+              "version": 1,
+              "status": "ok",
+              "parent_evidence": null,
+              "output": {
+                "scope": {
+                  "selection_digest": "ca535ffcfd5e742c8dc7b866c8173165ed1ab1472bf4416d43b32d1164fa6294",
+                  "date_windows": [
+                    {
+                      "field": "order_date",
+                      "start": "2026-06-01",
+                      "end": "2026-06-08",
+                      "boundary": "[start,end)",
+                      "timezone": "Asia/Shanghai"
+                    }
+                  ],
+                  "period_rows": 8
+                },
+                "counts": {
+                  "input_rows": 9,
+                  "selected_rows": 6,
+                  "valid_rows": 6,
+                  "missing_rows": 0,
+                  "missing_date_rows": 0,
+                  "invalid_rows": 0,
+                  "excluded_rows": 3
+                },
+                "table": {
+                  "columns": [
+                    "value",
+                    "selected_rows",
+                    "valid_rows",
+                    "missing_rows"
+                  ],
+                  "rows": [
+                    [
+                      6,
+                      6,
+                      6,
+                      0
+                    ]
+                  ]
+                },
+                "preview": null,
+                "metric": {
+                  "id": "paid_order_count",
+                  "version": 1,
+                  "operation": "count",
+                  "field": null,
+                  "numeric_type": null,
+                  "contract": "weekly_orders",
+                  "contract_version": 1,
+                  "unit": "单",
+                  "field_bindings": [
+                    [
+                      "order_id",
+                      "order_id"
+                    ],
+                    [
+                      "order_date",
+                      "order_date"
+                    ],
+                    [
+                      "status",
+                      "status"
+                    ],
+                    [
+                      "amount",
+                      "amount"
+                    ],
+                    [
+                      "channel",
+                      "channel"
+                    ],
+                    [
+                      "region",
+                      "region"
+                    ]
+                  ]
+                },
+                "value": 6,
+                "shape": "scalar",
+                "group_fields": [],
+                "all_groups": null,
+                "chart": null,
+                "notes": []
+              },
+              "error": null,
+              "failure_counts": null,
+              "failure_scope": null,
+              "failure_metric": null,
+              "schema_version": 1,
+              "parameters": {
+                "metric": "paid_order_count"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "halt": null
+}
